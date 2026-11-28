@@ -5,13 +5,13 @@
 class Hersko < Formula
   desc "CLI for the Hersko workout-tracking server"
   homepage "https://hersko.app"
-  version "0.3.19"
+  version "0.3.20"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://releases.hersko.app/v0.3.19/hersko_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "90f9c7e345d43004e4efcc1d645440f2c677c228a3b716f91988a5c0b4bf3a4f"
+      url "https://releases.hersko.app/v0.3.20/hersko_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "44c201a4ad7cf6309f628ff9e92314b6b13068ba023e671f81e34f5a21712625"
 
       define_method(:install) do
         bin.install "hersko"
@@ -19,8 +19,8 @@ class Hersko < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://releases.hersko.app/v0.3.19/hersko_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "bbc5030c89e3cb95287c875975f2fcc387dee8165d8cae951a0ae02b1d1c421e"
+      url "https://releases.hersko.app/v0.3.20/hersko_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "638dc47ca16c685c77586550519b1b9434e247efa7547f6b4643dad439558d70"
 
       define_method(:install) do
         bin.install "hersko"
@@ -31,8 +31,8 @@ class Hersko < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://releases.hersko.app/v0.3.19/hersko_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "e39d2fdae49d2ab0144a1b767c112f4438c5feca81a81238d0c244a80b17bd4d"
+      url "https://releases.hersko.app/v0.3.20/hersko_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "94ade6f6d3eccc19f582d75244e1d4bda8340c0f2f39351a8adbc83ebf4722c5"
       define_method(:install) do
         bin.install "hersko"
         generate_completions_from_executable(bin/"hersko", "completion")
